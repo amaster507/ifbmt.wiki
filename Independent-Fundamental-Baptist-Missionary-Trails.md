@@ -2,7 +2,7 @@
 
 ### Launching tentatively in January 2018.
 
-ifbmt stands for Independent Fundamental Baptist Missionary Trails. This project was envisioned while on deputation throughout the states.
+ifbmt stands for Independent Fundamental Baptist Missionary Trails. This project was envisioned by my friends while on deputation throughout the states.
 
 ## PURPOSE
 
