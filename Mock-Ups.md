@@ -30,4 +30,4 @@
 
 **Booking A Church:** This mock-up shows the form slide out for booking a meeting. Notice the options include the start date and time, the end date and time, send confirmation switch and meeting notes. There are buttons on the bottom to save or cancel the booking.
 
-    Screen shots coming soon.
+![MockUp Quick Cal, Church View, Booking Meeting](http://amasterdesigns.com/wp-content/uploads/mock-up_quick-cal_and_church-view_booking.png)
