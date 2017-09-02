@@ -1,1 +1,2 @@
 ![MockUp Quick Cal and Church View](http://amasterdesigns.com/wp-content/uploads/mock-up_quick-cal_and_church-view.png)
+![MockUp Quick Cal, Church View, Adding Note](http://amasterdesigns.com/wp-content/uploads/mock-up_quick-cal_and_church-view_add-notes.png)
