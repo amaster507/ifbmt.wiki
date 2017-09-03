@@ -6,7 +6,7 @@
 
 **Church Listings:** In this mock-up, you will see the Quick Cal on the left side panel. And on the right side panel, you will find the church listings.
 
-    Screen shots coming soon.
+![MockUp Quick Cal and Church Listings](http://amasterdesigns.com/wp-content/uploads/mock-up_quick-cal_and_church-listings.png)
 
 ***
 
